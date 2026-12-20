@@ -1,10 +1,10 @@
 # Roadster
 
-Ano White, gold-glazed glass, and a full-width taillight. A dark [Omarchy](https://omarchy.org/) theme built from the colors in Tesla's next-gen Roadster photographs, released 15 October 2026.
+Ano White, gold-glazed glass, and a full-width taillight. A dark [Omarchy](https://omarchy.org/) theme built from Tesla's next-gen Roadster reveal, released 15 October 2026.
 
 ![Roadster](preview.png)
 
-Not affiliated with Tesla or SpaceX. The photographs stay Tesla's. See [NOTICE](NOTICE).
+Not affiliated with Tesla or SpaceX. The photographs and footage stay Tesla's. See [NOTICE](NOTICE).
 
 ## Install
 
@@ -21,6 +21,14 @@ omarchy theme install https://github.com/IM0001GT/omarchy-roadster-theme.git
 ```
 
 The theme shows up as **roadster**. Cycle wallpapers with `omarchy theme bg next`.
+
+## Animated Intros
+
+Includes companion background intro sequences in `backgrounds/intros/` that play automatically at login, on theme switch, and when switching wallpapers, landing seamlessly on the matching still:
+
+- `01-side-studio.mp4` — studio spotlight reveal into `01-side-studio.jpg`
+- `02-kickflip-lineup.mp4` — slow-motion 4K kickflip over the Tesla lineup blending seamlessly into the official press photo `02-kickflip-lineup.jpg`
+- `03-kickflip-ramp.mp4` — slow-motion 4K ramp-angle kickflip blending seamlessly into `03-kickflip-ramp.jpg`
 
 ## Palette
 
@@ -46,19 +54,16 @@ Sampled from the studio void, the Ano White paint, the gold-glazed glass, and th
 | Magenta | `#d08aa0` | Red light on white paint |
 | Brown | `#a88862` | Desert and bronze spokes |
 
-Window borders run gold into taillight red. Icons are `Yaru-wartybrown`. Keyboard glow is the gold accent.
+Window borders run gold into taillight red. Keyboard glow is the gold accent.
 
 ## Wallpapers
 
-Forty-four photographs, deduplicated from the threads below. `01-side-studio.jpg` is first.
-
-Studio and desert hero shots come first, then the night and flight shots, then the cockpit, hardware, and detail frames. A few of the later files are smaller crops from the same night.
+Fifty-one full-resolution 4K landscape wallpapers (`3840px` wide) sourced directly from Tesla's official Roadster press gallery and 4K reveal footage: studio hero shots and kickflip/ramp stunts up front, followed by desert, night, cockpit, and hardware detail frames.
 
 Sources:
 
+- [Tesla Official Roadster Press Gallery](https://digitalassets.tesla.com/tesla-contents/raw/upload/tesla-gallery-roadster.zip)
+- [Tesla — Roadster Event (4K)](https://www.youtube.com/watch?v=qt5p-_tE8d0)
+- [Tesla — The Kickflip | Roadster](https://www.youtube.com/watch?v=r5vsHHPVhJg)
+- [Tesla — Roadster | The Last Best Driver's Car](https://www.youtube.com/watch?v=cvKIR-c1SsU)
 - [Tesla](https://x.com/Tesla/status/2110907035571401174) and [Out of this world](https://x.com/Tesla/status/2110965323054866905)
-- [Sawyer Merritt](https://x.com/SawyerMerritt/status/2110912077816848877)
-- [The Tesla Newswire](https://x.com/TeslaNewswire/status/2110959644982325319)
-- [Chansoo](https://x.com/Chansoo/status/2110924789426831613)
-- [Dirty Tesla](https://x.com/DirtyTesLa/status/2110927245241909568)
-- [non aesthetic things](https://x.com/PicturesFoIder/status/2110962571474055302)
